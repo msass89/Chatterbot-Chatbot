@@ -1,0 +1,86 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python build
+build/
+dist/
+
+# FastAPI / Backend
+*.log
+logs/
+backend/uploads/
+backend/temp/
+backend/tmp/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Machine Learning / Models
+*.model
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# UV
+# pyproject.toml und uv.lock NICHT ignorieren!
+
+# Node.js / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# Frontend frameworks
+.next/
+.nuxt/
+.output/
+out/
+frontend/.vite/
+
+# Testing
+coverage/
+.nyc_output/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# VS Code / IDE
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary / Backup files
+*.tmp
+*.bak
+*.old
+*.orig
+*.backup
+*.swp
+*.swo
+
+materials-chatterbot/*
