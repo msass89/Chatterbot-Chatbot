@@ -1,16 +1,21 @@
 from fastapi import FastAPI
-from controller.chat import router as chat_router
+from router.chat import router as chat_router
+from router.train import router as train_router
 
-# entry point of the app
+# Einstiegspunkt für die App als FastAPI Api
 app = FastAPI(
     title="Chatbot API",
-    description="ChatterBot API",
-    version="1.0.0"
+    description="ChatterBot API"
 )
 
-# Chat-Router
+# definiert den Chat-Router
 app.include_router(
     chat_router,
-    prefix="/controller/chat",
-    tags=["Chat"]
+    prefix="/chat"
+)
+
+# definiert den Trainings-Router
+app.include_router(
+    train_router,
+    prefix="/train"
 )
