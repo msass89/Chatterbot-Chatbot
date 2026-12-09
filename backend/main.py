@@ -11,11 +11,13 @@ app = FastAPI(
 # definiert den Chat-Router
 app.include_router(
     chat_router,
-    prefix="/chat"
+    prefix="/chat",
+    tags=["Chat"]
 )
 
 # definiert den Trainings-Router
 app.include_router(
     train_router,
-    prefix="/train"
+    prefix="/train",
+    tags=["Training"]
 )
