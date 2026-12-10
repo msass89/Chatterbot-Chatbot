@@ -6,7 +6,7 @@ url = "https://perenual.com/api/species-care-guide-list"
 
 # definiert API als parameter
 params = {
-    "key": "sk-ROUM6b166cc80ec9720974"
+    "key": "...." # Hier kommt ein aktueller Api-Key rein
 }
 
 # startet einen HTTP-request und speichert das HTTP-response
